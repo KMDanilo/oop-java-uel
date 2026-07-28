@@ -1,0 +1,9 @@
+# Compiled class files
+bin/
+*.class
+
+# VS Code
+.vscode/
+
+# Zip files inside bin
+*.zip
